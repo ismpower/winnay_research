@@ -1,0 +1,732 @@
+{
+  "generated_by": "scripts/p3_prediction_table.py",
+  "inputs": "approximate bulk handbook planning values; see script docstring",
+  "known_surface_factor": 2.0,
+  "rows": [
+    {
+      "metal": "Cu",
+      "d32_m": 3e-09,
+      "surface_atom_fraction": 0.45502972123813507,
+      "kubo_spacing_K": 32.786479872111116,
+      "window_K": [
+        31.061399488100133,
+        160.3483547741458
+      ],
+      "window_clears_kubo": false,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 38.82674936012516,
+          "known_surface_entropy_over_required": 0.3638178324528061,
+          "allowance_over_bulk_C": 0.44889321039910746
+        },
+        "prefactor_1": {
+          "T_K": 66.11139677151313,
+          "known_surface_entropy_over_required": 0.18699262541396985,
+          "allowance_over_bulk_C": 0.15699393487221702
+        },
+        "prefactor_4": {
+          "T_K": 145.77123161285982,
+          "known_surface_entropy_over_required": 0.07216535679120764,
+          "allowance_over_bulk_C": 0.029024477381345372
+        }
+      }
+    },
+    {
+      "metal": "Cu",
+      "d32_m": 5e-09,
+      "surface_atom_fraction": 0.27301783274288105,
+      "kubo_spacing_K": 7.081879652375999,
+      "window_K": [
+        25.983148204865707,
+        113.1594635569956
+      ],
+      "window_clears_kubo": true,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 32.47893525608213,
+          "known_surface_entropy_over_required": 0.26116988885638626,
+          "allowance_over_bulk_C": 0.3546048211869156
+        },
+        "prefactor_1": {
+          "T_K": 53.5920936813795,
+          "known_surface_entropy_over_required": 0.14804787262687674,
+          "allowance_over_bulk_C": 0.14635900232520693
+        },
+        "prefactor_4": {
+          "T_K": 102.87223959726872,
+          "known_surface_entropy_over_required": 0.06371594914802436,
+          "allowance_over_bulk_C": 0.036405189689167
+        }
+      }
+    },
+    {
+      "metal": "Cu",
+      "d32_m": 1e-08,
+      "surface_atom_fraction": 0.13650891637144053,
+      "kubo_spacing_K": 0.8852349565469999,
+      "window_K": [
+        20.42755918593446,
+        78.9010577708811
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 25.534448982418073,
+          "known_surface_entropy_over_required": 0.15958341851401742,
+          "allowance_over_bulk_C": 0.235039480702711
+        },
+        "prefactor_1": {
+          "T_K": 41.42554144066968,
+          "known_surface_entropy_over_required": 0.1015565430384354,
+          "allowance_over_bulk_C": 0.12032608615647257
+        },
+        "prefactor_4": {
+          "T_K": 71.72823433716462,
+          "known_surface_entropy_over_required": 0.050342509631464555,
+          "allowance_over_bulk_C": 0.03954261100840474
+        }
+      }
+    },
+    {
+      "metal": "Cu",
+      "d32_m": 2e-08,
+      "surface_atom_fraction": 0.06825445818572026,
+      "kubo_spacing_K": 0.11065436956837499,
+      "window_K": [
+        16.003581413491943,
+        58.951303049517456
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 20.00447676686493,
+          "known_surface_entropy_over_required": 0.09485147488753427,
+          "allowance_over_bulk_C": 0.14424833182361238
+        },
+        "prefactor_1": {
+          "T_K": 32.47893525608213,
+          "known_surface_entropy_over_required": 0.06529247221409656,
+          "allowance_over_bulk_C": 0.0886512052967289
+        },
+        "prefactor_4": {
+          "T_K": 53.5920936813795,
+          "known_surface_entropy_over_required": 0.037011968156719185,
+          "allowance_over_bulk_C": 0.03658975058130173
+        }
+      }
+    },
+    {
+      "metal": "Cu",
+      "d32_m": 5e-08,
+      "surface_atom_fraction": 0.027301783274288106,
+      "kubo_spacing_K": 0.0070818796523760014,
+      "window_K": [
+        11.44492306421722,
+        42.09867166946309
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 14.306153830271523,
+          "known_surface_entropy_over_required": 0.04685721827286841,
+          "allowance_over_bulk_C": 0.07330382264536678
+        },
+        "prefactor_1": {
+          "T_K": 23.618935863538805,
+          "known_surface_entropy_over_required": 0.03380747293909718,
+          "allowance_over_bulk_C": 0.050518731344810996
+        },
+        "prefactor_4": {
+          "T_K": 38.27151969951189,
+          "known_surface_entropy_over_required": 0.02217068937777276,
+          "allowance_over_bulk_C": 0.027592631185230893
+        }
+      }
+    },
+    {
+      "metal": "Ag",
+      "d32_m": 3e-09,
+      "surface_atom_fraction": 0.5150136513781802,
+      "kubo_spacing_K": 51.14274180033981,
+      "window_K": [
+        21.337319928676884,
+        116.44501724129891
+      ],
+      "window_clears_kubo": false,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 26.671649910846103,
+          "known_surface_entropy_over_required": 0.3947274207759708,
+          "allowance_over_bulk_C": 0.4697358026874951
+        },
+        "prefactor_1": {
+          "T_K": 45.84087039565458,
+          "known_surface_entropy_over_required": 0.19709699778930112,
+          "allowance_over_bulk_C": 0.15760527628214654
+        },
+        "prefactor_4": {
+          "T_K": 105.859106582999,
+          "known_surface_entropy_over_required": 0.07392282015789131,
+          "allowance_over_bulk_C": 0.02654785811892373
+        }
+      }
+    },
+    {
+      "metal": "Ag",
+      "d32_m": 5e-09,
+      "surface_atom_fraction": 0.3090081908269081,
+      "kubo_spacing_K": 11.046832228873397,
+      "window_K": [
+        17.856404279314287,
+        80.1364989156976
+      ],
+      "window_clears_kubo": false,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 22.320505349142856,
+          "known_surface_entropy_over_required": 0.2865465394122025,
+          "allowance_over_bulk_C": 0.37664015949219865
+        },
+        "prefactor_1": {
+          "T_K": 36.94844574505435,
+          "known_surface_entropy_over_required": 0.15766424575240529,
+          "allowance_over_bulk_C": 0.14940460375873385
+        },
+        "prefactor_4": {
+          "T_K": 72.85136265063417,
+          "known_surface_entropy_over_required": 0.06598002297631034,
+          "allowance_over_bulk_C": 0.03495056752086137
+        }
+      }
+    },
+    {
+      "metal": "Ag",
+      "d32_m": 1e-08,
+      "surface_atom_fraction": 0.15450409541345406,
+      "kubo_spacing_K": 1.3808540286091746,
+      "window_K": [
+        14.07944264010851,
+        54.87132822808111
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 17.599303300135638,
+          "known_surface_entropy_over_required": 0.17762527425415386,
+          "allowance_over_bulk_C": 0.2546133249664901
+        },
+        "prefactor_1": {
+          "T_K": 28.464124524527506,
+          "known_surface_entropy_over_required": 0.10974727585479513,
+          "allowance_over_bulk_C": 0.12526597609556422
+        },
+        "prefactor_4": {
+          "T_K": 49.883025661891914,
+          "known_surface_entropy_over_required": 0.052870078902884185,
+          "allowance_over_bulk_C": 0.03941661306049087
+        }
+      }
+    },
+    {
+      "metal": "Ag",
+      "d32_m": 2e-08,
+      "surface_atom_fraction": 0.07725204770672703,
+      "kubo_spacing_K": 0.17260675357614683,
+      "window_K": [
+        11.09239107050235,
+        40.64329031955979
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 13.865488838127936,
+          "known_surface_entropy_over_required": 0.10701645403838995,
+          "allowance_over_bulk_C": 0.15835075808005017
+        },
+        "prefactor_1": {
+          "T_K": 22.320505349142856,
+          "known_surface_entropy_over_required": 0.07163663485305062,
+          "allowance_over_bulk_C": 0.09416003987304966
+        },
+        "prefactor_4": {
+          "T_K": 36.94844574505435,
+          "known_surface_entropy_over_required": 0.03941606143810132,
+          "allowance_over_bulk_C": 0.03735115093968346
+        }
+      }
+    },
+    {
+      "metal": "Ag",
+      "d32_m": 5e-08,
+      "surface_atom_fraction": 0.030900819082690812,
+      "kubo_spacing_K": 0.011046832228873399,
+      "window_K": [
+        8.039954084419874,
+        28.91851060550116
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 10.049942605524842,
+          "known_surface_entropy_over_required": 0.05419215339036509,
+          "allowance_over_bulk_C": 0.08077027991196122
+        },
+        "prefactor_1": {
+          "T_K": 16.303326678284208,
+          "known_surface_entropy_over_required": 0.03779338308442394,
+          "allowance_over_bulk_C": 0.05501675671563482
+        },
+        "prefactor_4": {
+          "T_K": 26.289555095910146,
+          "known_surface_entropy_over_required": 0.024075824136647835,
+          "allowance_over_bulk_C": 0.02890744629912237
+        }
+      }
+    },
+    {
+      "metal": "Au",
+      "d32_m": 3e-09,
+      "surface_atom_fraction": 0.5137183535005764,
+      "kubo_spacing_K": 44.97881607086446,
+      "window_K": [
+        15.648811913450817,
+        85.26056957229709
+      ],
+      "window_clears_kubo": false,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 19.56101489181352,
+          "known_surface_entropy_over_required": 0.39478864281341064,
+          "allowance_over_bulk_C": 0.4689387163288565
+        },
+        "prefactor_1": {
+          "T_K": 33.59658411565545,
+          "known_surface_entropy_over_required": 0.1969926582667377,
+          "allowance_over_bulk_C": 0.15749525137855136
+        },
+        "prefactor_4": {
+          "T_K": 77.50960870208826,
+          "known_surface_entropy_over_required": 0.07389852090908833,
+          "allowance_over_bulk_C": 0.026582196064611034
+        }
+      }
+    },
+    {
+      "metal": "Au",
+      "d32_m": 5e-09,
+      "surface_atom_fraction": 0.3082310121003458,
+      "kubo_spacing_K": 9.715424271306723,
+      "window_K": [
+        13.1008233307014,
+        58.70246402570324
+      ],
+      "window_clears_kubo": false,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 16.37602916337675,
+          "known_surface_entropy_over_required": 0.2868021766485499,
+          "allowance_over_bulk_C": 0.375934170533152
+        },
+        "prefactor_1": {
+          "T_K": 27.08567230979757,
+          "known_surface_entropy_over_required": 0.1575959716621384,
+          "allowance_over_bulk_C": 0.14923680660363428
+        },
+        "prefactor_4": {
+          "T_K": 53.36587638700294,
+          "known_surface_entropy_over_required": 0.06594982118508527,
+          "allowance_over_bulk_C": 0.03496148985533034
+        }
+      }
+    },
+    {
+      "metal": "Au",
+      "d32_m": 1e-08,
+      "surface_atom_fraction": 0.1541155060501729,
+      "kubo_spacing_K": 1.2144280339133404,
+      "window_K": [
+        10.337627940486819,
+        40.21143871017725
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 12.922034925608521,
+          "known_surface_entropy_over_required": 0.1780829167697136,
+          "allowance_over_bulk_C": 0.2541696418190992
+        },
+        "prefactor_1": {
+          "T_K": 20.873340244069883,
+          "known_surface_entropy_over_required": 0.10974434744014368,
+          "allowance_over_bulk_C": 0.12506586902537306
+        },
+        "prefactor_4": {
+          "T_K": 36.55585337288841,
+          "known_surface_entropy_over_required": 0.05284178900287578,
+          "allowance_over_bulk_C": 0.039395876760928164
+        }
+      }
+    },
+    {
+      "metal": "Au",
+      "d32_m": 2e-08,
+      "surface_atom_fraction": 0.07705775302508645,
+      "kubo_spacing_K": 0.15180350423916755,
+      "window_K": [
+        8.154449974480556,
+        29.79423954077733
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 10.193062468100695,
+          "known_surface_entropy_over_required": 0.1075802405443318,
+          "allowance_over_bulk_C": 0.15816609577315419
+        },
+        "prefactor_1": {
+          "T_K": 16.37602916337675,
+          "known_surface_entropy_over_required": 0.07170054416213748,
+          "allowance_over_bulk_C": 0.093983542633288
+        },
+        "prefactor_4": {
+          "T_K": 27.08567230979757,
+          "known_surface_entropy_over_required": 0.0393989929155346,
+          "allowance_over_bulk_C": 0.03730920165090857
+        }
+      }
+    },
+    {
+      "metal": "Au",
+      "d32_m": 5e-08,
+      "surface_atom_fraction": 0.030823101210034586,
+      "kubo_spacing_K": 0.009715424271306724,
+      "window_K": [
+        5.927431450087074,
+        21.209414881708017
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 7.409289312608841,
+          "known_surface_entropy_over_required": 0.054797047324465636,
+          "allowance_over_bulk_C": 0.0807429254768553
+        },
+        "prefactor_1": {
+          "T_K": 11.974476130855203,
+          "known_surface_entropy_over_required": 0.0379188639549794,
+          "allowance_over_bulk_C": 0.054929056888993244
+        },
+        "prefactor_4": {
+          "T_K": 19.281286256098195,
+          "known_surface_entropy_over_required": 0.02408066557119369,
+          "allowance_over_bulk_C": 0.028857810628774273
+        }
+      }
+    },
+    {
+      "metal": "Pd",
+      "d32_m": 3e-09,
+      "surface_atom_fraction": 0.4899509722860339,
+      "kubo_spacing_K": 3.019724141512149,
+      "window_K": [
+        23.069262958770516,
+        128.9627964532703
+      ],
+      "window_clears_kubo": true,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 28.836578698463143,
+          "known_surface_entropy_over_required": 0.3200948300725621,
+          "allowance_over_bulk_C": 0.48852446934195076
+        },
+        "prefactor_1": {
+          "T_K": 51.80253640489899,
+          "known_surface_entropy_over_required": 0.18376793608308606,
+          "allowance_over_bulk_C": 0.16682706506650505
+        },
+        "prefactor_4": {
+          "T_K": 117.23890586660936,
+          "known_surface_entropy_over_required": 0.07231668056797397,
+          "allowance_over_bulk_C": 0.029206916236922984
+        }
+      }
+    },
+    {
+      "metal": "Pd",
+      "d32_m": 5e-09,
+      "surface_atom_fraction": 0.29397058337162035,
+      "kubo_spacing_K": 0.6522604145666241,
+      "window_K": [
+        18.55967408038829,
+        90.23764911670196
+      ],
+      "window_clears_kubo": true,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 23.199592600485364,
+          "known_surface_entropy_over_required": 0.20931893288231296,
+          "allowance_over_bulk_C": 0.37713739785621425
+        },
+        "prefactor_1": {
+          "T_K": 41.404965134391105,
+          "known_surface_entropy_over_required": 0.14206254492870962,
+          "allowance_over_bulk_C": 0.15789569474865842
+        },
+        "prefactor_4": {
+          "T_K": 82.03422646972905,
+          "known_surface_entropy_over_required": 0.06370703820034021,
+          "allowance_over_bulk_C": 0.03749399349084031
+        }
+      }
+    },
+    {
+      "metal": "Pd",
+      "d32_m": 1e-08,
+      "surface_atom_fraction": 0.14698529168581018,
+      "kubo_spacing_K": 0.08153255182082801,
+      "window_K": [
+        13.393980759602096,
+        62.080800705336884
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 16.74247594950262,
+          "known_surface_entropy_over_required": 0.10509488506142627,
+          "allowance_over_bulk_C": 0.22822164596758868
+        },
+        "prefactor_1": {
+          "T_K": 31.091769946512173,
+          "known_surface_entropy_over_required": 0.09157397305489552,
+          "allowance_over_bulk_C": 0.13116457436607704
+        },
+        "prefactor_4": {
+          "T_K": 56.437091550306256,
+          "known_surface_entropy_over_required": 0.049750113380877106,
+          "allowance_over_bulk_C": 0.04176843055926941
+        }
+      }
+    },
+    {
+      "metal": "Pd",
+      "d32_m": 2e-08,
+      "surface_atom_fraction": 0.07349264584290509,
+      "kubo_spacing_K": 0.010191568977603501,
+      "window_K": [
+        9.072319422974976,
+        45.54546164783022
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 11.340399278718719,
+          "known_surface_entropy_over_required": 0.04625344241668517,
+          "allowance_over_bulk_C": 0.11966056020815079
+        },
+        "prefactor_1": {
+          "T_K": 23.199592600485364,
+          "known_surface_entropy_over_required": 0.05232973322057824,
+          "allowance_over_bulk_C": 0.09428434946405356
+        },
+        "prefactor_4": {
+          "T_K": 41.404965134391105,
+          "known_surface_entropy_over_required": 0.035515636232177406,
+          "allowance_over_bulk_C": 0.039473923687164604
+        }
+      }
+    },
+    {
+      "metal": "Pd",
+      "d32_m": 5e-08,
+      "surface_atom_fraction": 0.029397058337162035,
+      "kubo_spacing_K": 0.0006522604145666242,
+      "window_K": [
+        4.660531777947596,
+        31.186459484165187
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 5.825664722434495,
+          "known_surface_entropy_over_required": 0.011915602177039925,
+          "allowance_over_bulk_C": 0.0399023929377536
+        },
+        "prefactor_1": {
+          "T_K": 14.895806798969968,
+          "known_surface_entropy_over_required": 0.02048354466076594,
+          "allowance_over_bulk_C": 0.04694841020599998
+        },
+        "prefactor_4": {
+          "T_K": 28.35132680378653,
+          "known_surface_entropy_over_required": 0.019388086602071062,
+          "allowance_over_bulk_C": 0.030005984179934247
+        }
+      }
+    },
+    {
+      "metal": "Pt",
+      "d32_m": 3e-09,
+      "surface_atom_fraction": 0.4943613163273673,
+      "kubo_spacing_K": 4.29719270140702,
+      "window_K": [
+        21.10984734242499,
+        116.1093462418113
+      ],
+      "window_clears_kubo": true,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 26.387309178031238,
+          "known_surface_entropy_over_required": 0.3464731896685933,
+          "allowance_over_bulk_C": 0.48109072736362224
+        },
+        "prefactor_1": {
+          "T_K": 46.49471097674091,
+          "known_surface_entropy_over_required": 0.18816920850317373,
+          "allowance_over_bulk_C": 0.16317378053271558
+        },
+        "prefactor_4": {
+          "T_K": 105.55395112891935,
+          "known_surface_entropy_over_required": 0.07280776617668491,
+          "allowance_over_bulk_C": 0.028377926970553864
+        }
+      }
+    },
+    {
+      "metal": "Pt",
+      "d32_m": 5e-09,
+      "surface_atom_fraction": 0.29661678979642037,
+      "kubo_spacing_K": 0.9281936235039164,
+      "window_K": [
+        17.26809821645404,
+        80.9259745599841
+      ],
+      "window_clears_kubo": true,
+      "discriminates": false,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 21.585122770567548,
+          "known_surface_entropy_over_required": 0.23654034496677628,
+          "allowance_over_bulk_C": 0.3784779247359023
+        },
+        "prefactor_1": {
+          "T_K": 37.31279599967378,
+          "known_surface_entropy_over_required": 0.1473878991149748,
+          "allowance_over_bulk_C": 0.1543709578024167
+        },
+        "prefactor_4": {
+          "T_K": 73.56906778180372,
+          "known_surface_entropy_over_required": 0.06441553509967235,
+          "allowance_over_bulk_C": 0.03662415962590411
+        }
+      }
+    },
+    {
+      "metal": "Pt",
+      "d32_m": 1e-08,
+      "surface_atom_fraction": 0.14830839489821018,
+      "kubo_spacing_K": 0.11602420293798955,
+      "window_K": [
+        12.939553110551467,
+        55.675668451462265
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 16.174441388189333,
+          "known_surface_entropy_over_required": 0.1295636968854883,
+          "allowance_over_bulk_C": 0.24200935985817507
+        },
+        "prefactor_1": {
+          "T_K": 28.328108068979905,
+          "known_surface_entropy_over_required": 0.09797240742406785,
+          "allowance_over_bulk_C": 0.12874094031850675
+        },
+        "prefactor_4": {
+          "T_K": 50.614244046783874,
+          "known_surface_entropy_over_required": 0.05076733557862605,
+          "allowance_over_bulk_C": 0.04085952005506005
+        }
+      }
+    },
+    {
+      "metal": "Pt",
+      "d32_m": 2e-08,
+      "surface_atom_fraction": 0.07415419744910509,
+      "kubo_spacing_K": 0.014503025367248694,
+      "window_K": [
+        9.344977513554609,
+        41.04407559964116
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 11.681221891943261,
+          "known_surface_entropy_over_required": 0.06486429656905471,
+          "allowance_over_bulk_C": 0.1384417941655804
+        },
+        "prefactor_1": {
+          "T_K": 21.585122770567548,
+          "known_surface_entropy_over_required": 0.05913508624169407,
+          "allowance_over_bulk_C": 0.09461948118397558
+        },
+        "prefactor_4": {
+          "T_K": 37.31279599967378,
+          "known_surface_entropy_over_required": 0.0368469747787437,
+          "allowance_over_bulk_C": 0.03859273945060417
+        }
+      }
+    },
+    {
+      "metal": "Pt",
+      "d32_m": 5e-08,
+      "surface_atom_fraction": 0.029661678979642038,
+      "kubo_spacing_K": 0.0009281936235039164,
+      "window_K": [
+        5.480626333158903,
+        28.568189986238316
+      ],
+      "window_clears_kubo": true,
+      "discriminates": true,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 6.850782916448629,
+          "known_surface_entropy_over_required": 0.021616497056386734,
+          "allowance_over_bulk_C": 0.05894094060472941
+        },
+        "prefactor_1": {
+          "T_K": 14.640267224408015,
+          "known_surface_entropy_over_required": 0.026179383961897895,
+          "allowance_over_bulk_C": 0.051013443840291696
+        },
+        "prefactor_4": {
+          "T_K": 25.971081805671194,
+          "known_surface_entropy_over_required": 0.02104585224212832,
+          "allowance_over_bulk_C": 0.029577401046069124
+        }
+      }
+    }
+  ]
+}
