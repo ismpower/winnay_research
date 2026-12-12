@@ -1,0 +1,126 @@
+{
+  "candidates": {
+    "C-A Chen 1994 CJP 32 479": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": true,
+      "c6_clears_kubo": true,
+      "metal": "Cu",
+      "stated_d_m": 5e-08,
+      "stated_range_K": [
+        0.3,
+        20.0
+      ],
+      "window_K": [
+        11.44492306421722,
+        42.09867166946309
+      ]
+    },
+    "C-B Chen 1995 NSM 6 597": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": true,
+      "c6_clears_kubo": true,
+      "metal": "Cu",
+      "stated_d_m": 5e-08,
+      "stated_range_K": [
+        1.0,
+        20.0
+      ],
+      "window_K": [
+        11.44492306421722,
+        42.09867166946309
+      ]
+    },
+    "P-A Chen 1995 PRB 52 9364": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": true,
+      "c6_clears_kubo": true,
+      "metal": "Pd",
+      "stated_d_m": 8.4e-09,
+      "stated_range_K": [
+        0.7,
+        20.0
+      ],
+      "window_K": [
+        14.607504255945873,
+        67.65235632545021
+      ]
+    },
+    "P-B Chen 1996 Czech JP 46 (3.2 nm)": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": false,
+      "c6_clears_kubo": true,
+      "metal": "Pd",
+      "stated_d_m": 3.2e-09,
+      "stated_range_K": [
+        0.3,
+        25.0
+      ],
+      "window_K": [
+        22.45800006484116,
+        122.59120669938501
+      ]
+    },
+    "P-B Chen 1996 Czech JP 46 (4.8 nm)": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": false,
+      "c6_clears_kubo": true,
+      "metal": "Pd",
+      "stated_d_m": 4.8e-09,
+      "stated_range_K": [
+        0.3,
+        25.0
+      ],
+      "window_K": [
+        18.894930542461346,
+        92.55225872182359
+      ]
+    },
+    "P-K Rupp 1987 PRB 36 7888": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": false,
+      "c6_clears_kubo": true,
+      "metal": "Pd",
+      "stated_d_m": 6e-09,
+      "stated_range_K": [
+        150.0,
+        300.0
+      ],
+      "window_K": [
+        17.1081034908112,
+        81.01436114314461
+      ]
+    },
+    "P-N Novotny 1973 PRB 8 4186 (In 2.2 nm)": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": false,
+      "c6_clears_kubo": false,
+      "metal": "In",
+      "stated_d_m": 2.2e-09,
+      "stated_range_K": [
+        1.5,
+        15.0
+      ],
+      "window_K": [
+        12.044536065514265,
+        87.58192161274708
+      ]
+    },
+    "P-N Novotny 1973 PRB 8 4186 (Pb 6.0 nm)": {
+      "c10_range_covers_window": false,
+      "c5_discriminates": false,
+      "c6_clears_kubo": true,
+      "metal": "Pb",
+      "stated_d_m": 6e-09,
+      "stated_range_K": [
+        1.5,
+        15.0
+      ],
+      "window_K": [
+        8.285672010276445,
+        37.493077686060346
+      ]
+    }
+  },
+  "generated_by": "scripts/p3_screening_triage.py",
+  "note": "stated mean size used as d32; handbook planning values; necessary, not sufficient"
+}
