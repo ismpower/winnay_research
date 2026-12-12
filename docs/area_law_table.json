@@ -1,0 +1,426 @@
+{
+  "generated_by": "scripts/area_law_table.py",
+  "model": "simple-cubic nearest-neighbour harmonic lattice, exact slab surface term, Debye-matched omega_0",
+  "units": "entropies per surface atom of one face, in k_B",
+  "model_summary": {
+    "classical_surface_entropy_free": 0.32979474453402774,
+    "classical_surface_entropy_clamped": -0.05056452057962729,
+    "low_T_coefficient_free": 0.4304549205350666,
+    "peak_surface_heat_capacity_free": 0.1878126518677345,
+    "peak_at_T_over_Theta": 0.16187620019219634,
+    "surface_entropy_reaches_0.25_at_T_over_Theta": 0.2880429483614114,
+    "aluminium_T_for_0.25_K": 123.19596901417566
+  },
+  "P1": [
+    {
+      "sample": "S1_block",
+      "area_over_volume_per_m": 1500.0,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.22037154277498833,
+          "reduced_t": 0.0020083216054588883,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.7361853457793007e-06,
+          "lattice_over_required": 6.944741383117203e-06
+        },
+        "prefactor_1": {
+          "T_K": 0.26297463022215095,
+          "reduced_t": 0.0023965781829733152,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 2.472370592341058e-06,
+          "lattice_over_required": 2.472370592341058e-06
+        },
+        "prefactor_4": {
+          "T_K": 0.3236485124436269,
+          "reduced_t": 0.0029495201237432107,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 3.74485044137217e-06,
+          "lattice_over_required": 9.362126103430424e-07
+        }
+      },
+      "electron_surface_dos_fraction_hard_wall": -6.734688762072732e-08
+    },
+    {
+      "sample": "S2_plate",
+      "area_over_volume_per_m": 8400.0,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.27561565979086955,
+          "reduced_t": 0.0025117802298366162,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 2.715775754340684e-06,
+          "lattice_over_required": 1.0863103017362736e-05
+        },
+        "prefactor_1": {
+          "T_K": 0.3426091384681875,
+          "reduced_t": 0.003122314824994778,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 4.1964845094922735e-06,
+          "lattice_over_required": 4.1964845094922735e-06
+        },
+        "prefactor_4": {
+          "T_K": 0.44949954253862345,
+          "reduced_t": 0.004096443812829099,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 7.223530989563161e-06,
+          "lattice_over_required": 1.8058827473907902e-06
+        }
+      },
+      "electron_surface_dos_fraction_hard_wall": -3.7714257067607296e-07
+    },
+    {
+      "sample": "S3_foil",
+      "area_over_volume_per_m": 80400.00000000001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.40330199081277207,
+          "reduced_t": 0.003675429647016116,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 5.8150068584476725e-06,
+          "lattice_over_required": 2.326002743379069e-05
+        },
+        "prefactor_1": {
+          "T_K": 0.5547216748050328,
+          "reduced_t": 0.005055369266370313,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 1.1001335608063113e-05,
+          "lattice_over_required": 1.1001335608063113e-05
+        },
+        "prefactor_4": {
+          "T_K": 0.8448599425471106,
+          "reduced_t": 0.007699499013520972,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 2.551998293024492e-05,
+          "lattice_over_required": 6.37999573256123e-06
+        }
+      },
+      "electron_surface_dos_fraction_hard_wall": -3.609793176470985e-06
+    }
+  ],
+  "P2": [
+    {
+      "material": "Si",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 1.119330730184659,
+          "reduced_t": 0.006764188644859171,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.9696113067805226e-05,
+          "lattice_over_required": 7.87844522712209e-05
+        },
+        "prefactor_1": {
+          "T_K": 1.7768267785954603,
+          "reduced_t": 0.010737480170560799,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 4.963481877297193e-05,
+          "lattice_over_required": 4.963481877297193e-05
+        },
+        "prefactor_4": {
+          "T_K": 2.8205366975077006,
+          "reduced_t": 0.017044687318235892,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 0.0001250955757227068,
+          "lattice_over_required": 3.12738939306767e-05
+        }
+      }
+    },
+    {
+      "material": "Si",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.5195473018344751,
+          "reduced_t": 0.0031396582482428686,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 4.243234645330467e-06,
+          "lattice_over_required": 1.6972938581321868e-05
+        },
+        "prefactor_1": {
+          "T_K": 0.8247299334792855,
+          "reduced_t": 0.004983896806081365,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 1.0692454052019699e-05,
+          "lattice_over_required": 1.0692454052019699e-05
+        },
+        "prefactor_4": {
+          "T_K": 1.3091771639946808,
+          "reduced_t": 0.007911443032874506,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 2.694439303228641e-05,
+          "lattice_over_required": 6.736098258071602e-06
+        }
+      }
+    },
+    {
+      "material": "Si",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.3038331052809279,
+          "reduced_t": 0.0018360832819576968,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.4511556859692114e-06,
+          "lattice_over_required": 5.8046227438768454e-06
+        },
+        "prefactor_1": {
+          "T_K": 0.4823049909457096,
+          "reduced_t": 0.002914600533280872,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 3.6567033942496912e-06,
+          "lattice_over_required": 3.6567033942496912e-06
+        },
+        "prefactor_4": {
+          "T_K": 0.7656114499967323,
+          "reduced_t": 0.004626639952597131,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 9.214443452720132e-06,
+          "lattice_over_required": 2.303610863180033e-06
+        }
+      }
+    },
+    {
+      "material": "Ge",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.6580379454085197,
+          "reduced_t": 0.006857981892460545,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 2.024614642067466e-05,
+          "lattice_over_required": 8.098458568269864e-05
+        },
+        "prefactor_1": {
+          "T_K": 1.0445701267764766,
+          "reduced_t": 0.010886367670470732,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 5.102102692551822e-05,
+          "lattice_over_required": 5.102102692551822e-05
+        },
+        "prefactor_4": {
+          "T_K": 1.6581517180995344,
+          "reduced_t": 0.017281031492217835,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 0.00012858994298884827,
+          "lattice_over_required": 3.214748574721207e-05
+        }
+      }
+    },
+    {
+      "material": "Ge",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.305434157950168,
+          "reduced_t": 0.0031831932173163498,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 4.361726434800182e-06,
+          "lattice_over_required": 1.7446905739200728e-05
+        },
+        "prefactor_1": {
+          "T_K": 0.4848465036371179,
+          "reduced_t": 0.005053004261786011,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 1.099104443519496e-05,
+          "lattice_over_required": 1.099104443519496e-05
+        },
+        "prefactor_4": {
+          "T_K": 0.7696458499166643,
+          "reduced_t": 0.008021144280758908,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 2.76968557935626e-05,
+          "lattice_over_required": 6.92421394839065e-06
+        }
+      }
+    },
+    {
+      "material": "Ge",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.1786189791404803,
+          "reduced_t": 0.0018615426863183777,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.4916787331461508e-06,
+          "lattice_over_required": 5.966714932584603e-06
+        },
+        "prefactor_1": {
+          "T_K": 0.28353995538908433,
+          "reduced_t": 0.002955014818545501,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 3.758816218662898e-06,
+          "lattice_over_required": 3.758816218662898e-06
+        },
+        "prefactor_4": {
+          "T_K": 0.4500916234596488,
+          "reduced_t": 0.004690793631540746,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 9.471758912206295e-06,
+          "lattice_over_required": 2.3679397280515736e-06
+        }
+      }
+    },
+    {
+      "material": "diamond",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 3.3641275191404314,
+          "reduced_t": 0.005880098282961745,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.4883773093943336e-05,
+          "lattice_over_required": 5.953509237577334e-05
+        },
+        "prefactor_1": {
+          "T_K": 5.34021956283869,
+          "reduced_t": 0.009334074200049877,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 3.750688420774797e-05,
+          "lattice_over_required": 3.750688420774797e-05
+        },
+        "prefactor_4": {
+          "T_K": 8.477070151791294,
+          "reduced_t": 0.0148169192043084,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 9.452493679658524e-05,
+          "lattice_over_required": 2.363123419914631e-05
+        }
+      }
+    },
+    {
+      "material": "diamond",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 1.5614896727691687,
+          "reduced_t": 0.0027292998530740907,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 3.2065179003279947e-06,
+          "lattice_over_required": 1.2826071601311979e-05
+        },
+        "prefactor_1": {
+          "T_K": 2.478710349191258,
+          "reduced_t": 0.004332493457906464,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 8.08001744656574e-06,
+          "lattice_over_required": 8.08001744656574e-06
+        },
+        "prefactor_4": {
+          "T_K": 3.934707415830666,
+          "reduced_t": 0.0068774046727260625,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 2.036099460814369e-05,
+          "lattice_over_required": 5.0902486520359225e-06
+        }
+      }
+    },
+    {
+      "material": "diamond",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.9131647002426506,
+          "reduced_t": 0.001596104236658082,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.0966079003567505e-06,
+          "lattice_over_required": 4.386431601427002e-06
+        },
+        "prefactor_1": {
+          "T_K": 1.449558605785409,
+          "reduced_t": 0.0025336575443219394,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 2.763290291332779e-06,
+          "lattice_over_required": 2.763290291332779e-06
+        },
+        "prefactor_4": {
+          "T_K": 2.301030855713315,
+          "reduced_t": 0.004021930651183811,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 6.96312846994552e-06,
+          "lattice_over_required": 1.74078211748638e-06
+        }
+      }
+    },
+    {
+      "material": "TeO2",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.385608571026117,
+          "reduced_t": 0.0065348532771545955,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.8383125838595657e-05,
+          "lattice_over_required": 7.353250335438263e-05
+        },
+        "prefactor_1": {
+          "T_K": 0.6121154512948123,
+          "reduced_t": 0.01037343296661304,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 4.6325818215498394e-05,
+          "lattice_over_required": 4.6325818215498394e-05
+        },
+        "prefactor_4": {
+          "T_K": 0.9716727113113742,
+          "reduced_t": 0.01646679840372314,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 0.00011675436398802283,
+          "lattice_over_required": 2.9188590997005707e-05
+        }
+      }
+    },
+    {
+      "material": "TeO2",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.1789836437420205,
+          "reduced_t": 0.0030332102000538647,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 3.96038129572767e-06,
+          "lattice_over_required": 1.584152518291068e-05
+        },
+        "prefactor_1": {
+          "T_K": 0.2841188243611848,
+          "reduced_t": 0.004814921062406177,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 9.979686008562257e-06,
+          "lattice_over_required": 9.979686008562257e-06
+        },
+        "prefactor_4": {
+          "T_K": 0.4510105206749128,
+          "reduced_t": 0.007643210759607406,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 2.5148188688601965e-05,
+          "lattice_over_required": 6.287047172150491e-06
+        }
+      }
+    },
+    {
+      "material": "TeO2",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.10467026983032804,
+          "reduced_t": 0.001773832085737139,
+          "required_per_surface_atom": 0.25,
+          "lattice_surface_entropy_per_surface_atom": 1.354422509224481e-06,
+          "lattice_over_required": 5.417690036897924e-06
+        },
+        "prefactor_1": {
+          "T_K": 0.166153696438458,
+          "reduced_t": 0.00281578291891408,
+          "required_per_surface_atom": 1.0,
+          "lattice_surface_entropy_per_surface_atom": 3.4129484592753413e-06,
+          "lattice_over_required": 3.4129484592753413e-06
+        },
+        "prefactor_4": {
+          "T_K": 0.2637525525148131,
+          "reduced_t": 0.004469776767598297,
+          "required_per_surface_atom": 4.0,
+          "lattice_surface_entropy_per_surface_atom": 8.600202970782089e-06,
+          "lattice_over_required": 2.1500507426955223e-06
+        }
+      }
+    }
+  ]
+}
