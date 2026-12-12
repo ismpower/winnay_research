@@ -1,11 +1,12 @@
-# Pre-registration P3 (draft): lattice-capacity crossing in free metal nanoparticles
+# Pre-registration P3: lattice-capacity crossing in free metal nanoparticles
 
-**Status: DRAFT, 2026-12-12. Not registered.** Awaiting the researcher's
-confirmation of R1-P3 to R5-P3 (marked "proposed" below). Until then this file
-may change. On registration the status line changes to REGISTERED with the
-date, the hashes in section 6 are filled in, and from then on corrections go in
-dated addenda (`docs/PREREGISTRATION_P3_ADDENDUM_<n>.md`), which may not change
-the hypothesis, the criteria or the falsifiers.
+**Status: REGISTERED, 2026-12-12.** The researcher confirmed R1-P3 to R5-P3 on
+2026-12-12 ("Register as written"). The registration time is the timestamp of
+the commit that set this status line (find it with
+`git log -S "REGISTERED, 2026-12-12" -- docs/PREREGISTRATION_P3.md`). **This file
+is not edited after registration.** Corrections go in dated addenda
+(`docs/PREREGISTRATION_P3_ADDENDUM_<n>.md`), which may not change the
+hypothesis, the criteria or the falsifiers.
 
 **Why P3.** P1 and P2 need a new sub-kelvin measurement. In nanoparticles,
 A/V = 6/d is about a million times larger, so the same framework puts the
@@ -57,8 +58,8 @@ integral of `C/T` (`active_entropy_from_table`).
 the registered baseline of section 3, which already contains the known surface
 term.
 
-- **[proposed R1-P3]** The sign is an **excess** below `T*`, the same as P1 and P2.
-- **[proposed R4-P3] Scope commitment.** P3 uses the same threshold rule and
+- **[confirmed R1-P3, 2026-12-12]** The sign is an **excess** below `T*`, the same as P1 and P2.
+- **[confirmed R4-P3, 2026-12-12] Scope commitment.** P3 uses the same threshold rule and
   the same active entropy as P1 (bulk electrons plus phonons). **A
   falsification of P3 counts against the lattice-capacity framework as
   registered,** as for P2.
@@ -124,7 +125,7 @@ C_base(T) = C_bulk(T) + K * C_surf(T)
 surface heat capacity per surface atom, free faces (`e3_core/area_law.py`),
 times the surface fraction `a (A/V)`. `K` is the known-surface allowance.
 
-- **[proposed R5-P3]** `K = 2`. At low T the full elastic surface term
+- **[confirmed R5-P3, 2026-12-12]** `K = 2`. At low T the full elastic surface term
   (`docs/SURFACE_BASELINE.md`, with Rayleigh waves) is 1.3 to 1.6 times this
   lattice term over the scanned Poisson ratios. `K = 2` covers that, with room
   for the difference between the simple-cubic model and real lattices.
@@ -154,7 +155,7 @@ the same metal, made by the same method, whose `A/V` differ by a factor of at
 least 4, `T2` follows from `T1` with no `f` (`partner_crossing_temperature`;
 with tables, the same relation through `active_entropy_from_table`).
 
-- **[proposed R3-P3]** Significance threshold `3u`, prefactor band 0.25-4,
+- **[confirmed R3-P3, 2026-12-12]** Significance threshold `3u`, prefactor band 0.25-4,
   allowance limit 30% (criterion 5), pair ratio at least 4.
 
 ## 4. Falsification and support
@@ -172,7 +173,7 @@ P3 is **falsified** by any of:
   A plain surface term does this; E3 predicts the excess shifts with size
   through `T*`.
 
-- **[proposed R2-P3]** F1 assumes the E3 excess, if real, is at least about
+- **[confirmed R2-P3, 2026-12-12]** F1 assumes the E3 excess, if real, is at least about
   60% of the baseline (seen at `3u <= 0.6`), the same assumption as P1 and P2.
 
 **Supported, not proven,** if every qualifying dataset meets the single-sample
@@ -193,27 +194,29 @@ quantum-size effects must then still be examined.
 | Simple-cubic lattice model for fcc metals | Allowance `K = 2` (R5-P3) |
 | Assistant's prior | Declared in the blindness statement |
 
-## 6. Frozen inputs (filled in at registration)
+## 6. Frozen inputs (SHA-256 at registration)
 
-At registration, record the SHA-256 of each file below with
-`sha256sum <file>`, run the full test suite and confirm the prediction table
-reproduces byte for byte.
+| File | SHA-256 |
+|---|---|
+| `e3_core/prediction_p3.py` | `23cdec0759dc5194d2644a1ff606d6d226e66086e0888f073208d3f56357ea1a` |
+| `e3_core/area_law.py` | `2bc11fa21056156e3793b976b3f5e6109f38a0611962abf97ceecebad06019b4` |
+| `e3_core/prediction_p1.py` (departure rule, threshold) | `5d1d68fa152471f7eb1ed2bb9a3724ad461f5d5ef4c26b7534b723feba9651d5` |
+| `e3_core/constants.py` | `be9de8f89b9c6b0d2c377c20b959826aee45fad2c3f8807c8dba1a3019659798` |
+| `e3_core/scales.py` | `e25a96c8bfb8ae16359ab0dd97b935b5db9590b180c4aa97d029bbfcd852fc1f` |
+| `e3_core/geometry.py` | `4683d9962bcd41218c45f17a4383b3d534f532b810738738d8770643f836d235` |
+| `e3_core/bcs.py` (imported via prediction_p1) | `fb3778260c9b61212f2a6f905e5c142378b5b69a4795c981b1010e584f92ec93` |
+| `e3_core/tests/test_prediction_p3.py` | `cc9fe65a02277ea058148565de4da7d2dc1cd4a8a32abb7bc79777ef043caaae` |
+| `scripts/p3_prediction_table.py` | `6fc2a58e3f9bf34b75ad35b0973121144f5058bf1a8adb72a40676f89b8f1c5b` |
+| `docs/p3_prediction_table.json` | `cfca5e4b3b070d5a7fd34746eab6fc062c5733f45497d390a728ef75c69e66ea` |
 
-- `e3_core/prediction_p3.py`
-- `e3_core/area_law.py`
-- `e3_core/prediction_p1.py` (departure rule, threshold; P1 hash must still be `5d1d68fa1524...`)
-- `e3_core/constants.py`, `e3_core/scales.py`, `e3_core/geometry.py`, `e3_core/bcs.py`
-- `e3_core/tests/test_prediction_p3.py`
-- `scripts/p3_prediction_table.py`, `docs/p3_prediction_table.json`
-
-At drafting, all 137 tests in `e3_core/tests` passed, the table reproduced
-byte for byte, and each of nine deliberately introduced errors in
-`prediction_p3.py` was caught by the tests.
+At registration all 137 tests in `e3_core/tests` passed and the prediction
+table reproduced byte for byte. Each of nine deliberately introduced errors in
+`prediction_p3.py` was caught by the tests while drafting. The P1 and P2 files
+listed carry their registration hashes.
 
 ## 7. Next steps
 
-1. The researcher confirms or changes R1-P3 to R5-P3; P3 is then registered.
-2. The researcher declares previously seen nanoparticle heat-capacity data in
+1. The researcher declares previously seen nanoparticle heat-capacity data in
    `docs/PREREGISTRATION_P3_ADDENDUM_1.md`.
-3. Blind, methods-only screening, with the qualifying list committed in an
+2. Blind, methods-only screening, with the qualifying list committed in an
    addendum before analysis.
