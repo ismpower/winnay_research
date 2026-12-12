@@ -1,0 +1,613 @@
+{
+  "generated_by": "scripts/surface_baseline_table.py",
+  "inputs": "P1: Phillips (1959) planning values; P2: approximate handbook values; see script docstring",
+  "assumptions": {
+    "alpha_band": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ],
+    "oxide_thickness_m": 5e-09,
+    "tls_density_max_per_J_m3": 1e+47,
+    "spin_density_per_m2": 5e+17,
+    "field_T": 0.001,
+    "spin_freezing_K": 0.1
+  },
+  "P1": [
+    {
+      "sample": "S1_block",
+      "area_over_volume_per_m": 1500.0,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.22037154277498833,
+          "baseline_J_per_K": 4.240865743093643e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 2.6147295352190866e-06,
+            "oxide_tls_max": 7.820909959737476e-05,
+            "surface_spins_1mT": 1.455225066490689e-07,
+            "surface_spins_interaction_bound": 0.0008044498605693064,
+            "total": 0.0008854192122085494
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.26297463022215095,
+          "baseline_J_per_K": 1.4899090340503303e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.0598349204386807e-06,
+            "oxide_tls_max": 2.656503529984111e-05,
+            "surface_spins_1mT": 2.9087705159109422e-08,
+            "surface_spins_interaction_bound": 0.0001607966768413144,
+            "total": 0.00018845063476675332
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.3236485124436269,
+          "baseline_J_per_K": 4.943506151147327e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 4.838184478615314e-07,
+            "oxide_tls_max": 9.853597860240258e-06,
+            "surface_spins_1mT": 5.787827444715541e-09,
+            "surface_spins_interaction_bound": 3.199500772372431e-05,
+            "total": 4.2338211859270816e-05
+          }
+        }
+      },
+      "spin_entropy_fraction_of_E3_capacity": 0.02254739713955729
+    },
+    {
+      "sample": "S2_plate",
+      "area_over_volume_per_m": 8400.0,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.27561565979086955,
+          "baseline_J_per_K": 7.821733167773852e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 4.850908877078073e-06,
+            "oxide_tls_max": 0.00011601262473701925,
+            "surface_spins_1mT": 1.1034037617026536e-07,
+            "surface_spins_interaction_bound": 0.0006099606453502386,
+            "total": 0.0007309345193405062
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.3426091384681875,
+          "baseline_J_per_K": 2.565508852408815e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 2.2852972760372595e-06,
+            "oxide_tls_max": 4.3967298779473026e-05,
+            "surface_spins_1mT": 2.1770817867459645e-08,
+            "surface_spins_interaction_bound": 0.00012034864011070723,
+            "total": 0.000166623006984085
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.44949954253862345,
+          "baseline_J_per_K": 8.055799473516004e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.2527609139466886e-06,
+            "oxide_tls_max": 1.837066875414532e-05,
+            "surface_spins_1mT": 4.0279094015584536e-09,
+            "surface_spins_interaction_bound": 2.226616562028869e-05,
+            "total": 4.189362319778226e-05
+          }
+        }
+      },
+      "spin_entropy_fraction_of_E3_capacity": 0.022547397139557303
+    },
+    {
+      "sample": "S3_foil",
+      "area_over_volume_per_m": 80400.00000000001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.40330199081277207,
+          "baseline_J_per_K": 5.296221403450166e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.4682151333974589e-05,
+            "oxide_tls_max": 0.00023996359289237435,
+            "surface_spins_1mT": 7.28444573470255e-08,
+            "surface_spins_interaction_bound": 0.0004026822526189807,
+            "total": 0.0006574008413026767
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.5547216748050328,
+          "baseline_J_per_K": 1.625076793223105e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 9.05256140189935e-06,
+            "oxide_tls_max": 0.00010756782050090173,
+            "surface_spins_1mT": 1.2548730311263863e-08,
+            "surface_spins_interaction_bound": 6.936896161806118e-05,
+            "total": 0.00018600189225117354
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.8448599425471106,
+          "baseline_J_per_K": 4.894153596500357e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 6.972474591536769e-06,
+            "oxide_tls_max": 5.439866558668743e-05,
+            "surface_spins_1mT": 1.7962934024471384e-09,
+            "surface_spins_interaction_bound": 9.929841570769314e-06,
+            "total": 7.130277804239596e-05
+          }
+        }
+      },
+      "spin_entropy_fraction_of_E3_capacity": 0.022547397139557303
+    }
+  ],
+  "P2": [
+    {
+      "material": "Si",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 1.119330730184659,
+          "baseline_J_per_K": 8.427661513424545e-10,
+          "fraction_of_baseline": {
+            "surface_phonon": 8.23249295088851e-05,
+            "oxide_tls_max": 0.001249360173984054,
+            "surface_spins_1mT": 1.7740084383061832e-08,
+            "surface_spins_interaction_bound": 9.80664846349641e-05,
+            "total": 0.0014297693282122863
+          }
+        },
+        "prefactor_1": {
+          "T_K": 1.7768267785954603,
+          "baseline_J_per_K": 3.371064605369818e-09,
+          "fraction_of_baseline": {
+            "surface_phonon": 5.186145580967797e-05,
+            "oxide_tls_max": 0.0004958089136173651,
+            "surface_spins_1mT": 1.7600396714125187e-09,
+            "surface_spins_interaction_bound": 9.72942755452283e-06,
+            "total": 0.0005574015570212373
+          }
+        },
+        "prefactor_4": {
+          "T_K": 2.8205366975077006,
+          "baseline_J_per_K": 1.3484258421479271e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 3.267066992640301e-05,
+            "oxide_tls_max": 0.00019676189776285383,
+            "surface_spins_1mT": 1.7461806670600152e-10,
+            "surface_spins_interaction_bound": 9.652814709436205e-07,
+            "total": 0.00023039802377826716
+          }
+        }
+      }
+    },
+    {
+      "material": "Si",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.5195473018344751,
+          "baseline_J_per_K": 8.427661513424545e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.7736368398837153e-05,
+            "oxide_tls_max": 0.0005799016232724902,
+            "surface_spins_1mT": 8.234206934389916e-08,
+            "surface_spins_interaction_bound": 0.00045518430003330855,
+            "total": 0.0010529046337739798
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.8247299334792855,
+          "baseline_J_per_K": 3.3710646053698204e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.1173211947192572e-05,
+            "oxide_tls_max": 0.00023013411170520428,
+            "surface_spins_1mT": 8.169376224020046e-09,
+            "surface_spins_interaction_bound": 4.516000229451761e-05,
+            "total": 0.0002864754953231385
+          }
+        },
+        "prefactor_4": {
+          "T_K": 1.3091771639946808,
+          "baseline_J_per_K": 1.3484258421479271e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 7.0386824636024095e-06,
+            "oxide_tls_max": 9.132878275365216e-05,
+            "surface_spins_1mT": 8.105051007825878e-10,
+            "surface_spins_interaction_bound": 4.480439696825228e-06,
+            "total": 0.00010284871541918058
+          }
+        }
+      }
+    },
+    {
+      "material": "Si",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.3038331052809279,
+          "baseline_J_per_K": 2.1069153783561377e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 6.0657526686816416e-06,
+            "oxide_tls_max": 0.0003391285265734392,
+            "surface_spins_1mT": 2.4076889523225577e-07,
+            "surface_spins_interaction_bound": 0.0013309669674533998,
+            "total": 0.001676402015590753
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.4823049909457096,
+          "baseline_J_per_K": 8.427661513424551e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 3.821184735364002e-06,
+            "oxide_tls_max": 0.00013458324495877573,
+            "surface_spins_1mT": 2.3887370430866314e-08,
+            "surface_spins_interaction_bound": 0.00013204864776690322,
+            "total": 0.0002704769648314738
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.7656114499967323,
+          "baseline_J_per_K": 3.37106460536982e-05,
+          "fraction_of_baseline": {
+            "surface_phonon": 2.4071955418110377e-06,
+            "oxide_tls_max": 5.340939615621363e-05,
+            "surface_spins_1mT": 2.369930088441253e-09,
+            "surface_spins_interaction_bound": 1.3100885148510033e-05,
+            "total": 6.891984677662314e-05
+          }
+        }
+      }
+    },
+    {
+      "material": "Ge",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.6580379454085197,
+          "baseline_J_per_K": 7.759314339780843e-10,
+          "fraction_of_baseline": {
+            "surface_phonon": 8.462381760799825e-05,
+            "oxide_tls_max": 0.0007977446617673968,
+            "surface_spins_1mT": 5.5751184837974347e-08,
+            "surface_spins_interaction_bound": 0.0003081905547862272,
+            "total": 0.0011906147853464604
+          }
+        },
+        "prefactor_1": {
+          "T_K": 1.0445701267764766,
+          "baseline_J_per_K": 3.1037257359123353e-09,
+          "fraction_of_baseline": {
+            "surface_phonon": 5.3309664563390735e-05,
+            "oxide_tls_max": 0.0003165851788228955,
+            "surface_spins_1mT": 5.531221575597457e-09,
+            "surface_spins_interaction_bound": 3.0576375679645026e-05,
+            "total": 0.00040047675028750685
+          }
+        },
+        "prefactor_4": {
+          "T_K": 1.6581517180995344,
+          "baseline_J_per_K": 1.2414902943649341e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 3.3582984273125384e-05,
+            "oxide_tls_max": 0.00012563691147525122,
+            "surface_spins_1mT": 5.48766821422778e-10,
+            "surface_spins_interaction_bound": 3.0335606824527124e-06,
+            "total": 0.00016225400519765074
+          }
+        }
+      }
+    },
+    {
+      "material": "Ge",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.305434157950168,
+          "baseline_J_per_K": 7.75931433978084e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.823164882576024e-05,
+            "oxide_tls_max": 0.00037028027141337535,
+            "surface_spins_1mT": 2.58773092803655e-07,
+            "surface_spins_interaction_bound": 0.0014304938377206805,
+            "total": 0.0018192645310526198
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.4848465036371179,
+          "baseline_J_per_K": 3.1037257359123366e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.1485219064933241e-05,
+            "oxide_tls_max": 0.00014694582309116562,
+            "surface_spins_1mT": 2.5673617550954452e-08,
+            "surface_spins_interaction_bound": 0.0001419229639269896,
+            "total": 0.00030037967970063945
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.7696458499166643,
+          "baseline_J_per_K": 1.2414902943649342e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 7.23523463128165e-06,
+            "oxide_tls_max": 5.8315488539312316e-05,
+            "surface_spins_1mT": 2.5471484248633557e-09,
+            "surface_spins_interaction_bound": 1.408054138975927e-05,
+            "total": 7.963381170877812e-05
+          }
+        }
+      }
+    },
+    {
+      "material": "Ge",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.1786189791404803,
+          "baseline_J_per_K": 1.9398285849452104e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 6.235136192061291e-06,
+            "oxide_tls_max": 0.0002165412163445968,
+            "surface_spins_1mT": 7.566500561286928e-07,
+            "surface_spins_interaction_bound": 0.004182789355899466,
+            "total": 0.004406322358492253
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.28353995538908433,
+          "baseline_J_per_K": 7.759314339780843e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 3.9278896686696925e-06,
+            "oxide_tls_max": 8.593443865497161e-05,
+            "surface_spins_1mT": 7.506983525319046e-08,
+            "surface_spins_interaction_bound": 0.00041498526398226236,
+            "total": 0.0005049226621411569
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.4500916234596488,
+          "baseline_J_per_K": 3.103725735912337e-05,
+          "fraction_of_baseline": {
+            "surface_phonon": 2.474415437610772e-06,
+            "oxide_tls_max": 3.410310458029965e-05,
+            "surface_spins_1mT": 7.447896235686696e-09,
+            "surface_spins_interaction_bound": 4.117175278729652e-05,
+            "total": 7.775672070144262e-05
+          }
+        }
+      }
+    },
+    {
+      "material": "diamond",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 3.3641275191404314,
+          "baseline_J_per_K": 1.952962209566046e-09,
+          "fraction_of_baseline": {
+            "surface_phonon": 6.221127694947563e-05,
+            "oxide_tls_max": 0.0016203727278714748,
+            "surface_spins_1mT": 8.475025631998148e-10,
+            "surface_spins_interaction_bound": 4.684959136538852e-06,
+            "total": 0.0016872698114600527
+          }
+        },
+        "prefactor_1": {
+          "T_K": 5.34021956283869,
+          "baseline_J_per_K": 7.811848838264185e-09,
+          "fraction_of_baseline": {
+            "surface_phonon": 3.919064868474203e-05,
+            "oxide_tls_max": 0.00064304534320094,
+            "surface_spins_1mT": 8.408290579964805e-11,
+            "surface_spins_interaction_bound": 4.6480681636061256e-07,
+            "total": 0.0006827008827849485
+          }
+        },
+        "prefactor_4": {
+          "T_K": 8.477070151791294,
+          "baseline_J_per_K": 3.124739535305672e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 2.4688561618470677e-05,
+            "oxide_tls_max": 0.0002551927135651061,
+            "surface_spins_1mT": 8.342080899723012e-12,
+            "surface_spins_interaction_bound": 4.611467682830167e-08,
+            "total": 0.00027992739820248603
+          }
+        }
+      }
+    },
+    {
+      "material": "diamond",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 1.5614896727691687,
+          "baseline_J_per_K": 1.9529622095660458e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.3403013317113124e-05,
+            "oxide_tls_max": 0.0007521103959978918,
+            "surface_spins_1mT": 3.933757861367898e-09,
+            "surface_spins_interaction_bound": 2.1745654014090903e-05,
+            "total": 0.0007872629970869571
+          }
+        },
+        "prefactor_1": {
+          "T_K": 2.478710349191258,
+          "baseline_J_per_K": 7.811848838264184e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 8.443369305126067e-06,
+            "oxide_tls_max": 0.0002984752084508181,
+            "surface_spins_1mT": 3.9027825411900307e-10,
+            "surface_spins_interaction_bound": 2.157442128606524e-06,
+            "total": 0.00030907641016280485
+          }
+        },
+        "prefactor_4": {
+          "T_K": 3.934707415830666,
+          "baseline_J_per_K": 3.1247395353056733e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 5.318989359782291e-06,
+            "oxide_tls_max": 0.00011844996497031405,
+            "surface_spins_1mT": 3.8720508665856456e-11,
+            "surface_spins_interaction_bound": 2.1404536903190685e-07,
+            "total": 0.00012398303841963692
+          }
+        }
+      }
+    },
+    {
+      "material": "diamond",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.9131647002426506,
+          "baseline_J_per_K": 4.8824055239151165e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 4.583766077050178e-06,
+            "oxide_tls_max": 0.00043983682779842755,
+            "surface_spins_1mT": 1.1502373659659172e-08,
+            "surface_spins_interaction_bound": 6.35846780662416e-05,
+            "total": 0.000508016774315379
+          }
+        },
+        "prefactor_1": {
+          "T_K": 1.449558605785409,
+          "baseline_J_per_K": 1.952962209566046e-05,
+          "fraction_of_baseline": {
+            "surface_phonon": 2.8875916841347824e-06,
+            "oxide_tls_max": 0.000174549360785395,
+            "surface_spins_1mT": 1.1411803762657087e-09,
+            "surface_spins_interaction_bound": 6.308399053213205e-06,
+            "total": 0.00018374649270311923
+          }
+        },
+        "prefactor_4": {
+          "T_K": 2.301030855713315,
+          "baseline_J_per_K": 7.811848838264182e-05,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.8190687731714003e-06,
+            "oxide_tls_max": 6.92699597327782e-05,
+            "surface_spins_1mT": 1.1321944780831776e-10,
+            "surface_spins_interaction_bound": 6.258724558316148e-07,
+            "total": 7.171501418122903e-05
+          }
+        }
+      }
+    },
+    {
+      "material": "TeO2",
+      "cube_edge_m": 0.001,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.385608571026117,
+          "baseline_J_per_K": 1.0365405677402444e-09,
+          "fraction_of_baseline": {
+            "surface_phonon": 7.683721718807153e-05,
+            "oxide_tls_max": 0.00034994249957401004,
+            "surface_spins_1mT": 1.215342806083664e-07,
+            "surface_spins_interaction_bound": 0.000671838495913335,
+            "total": 0.0010987397469560249
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.6121154512948123,
+          "baseline_J_per_K": 4.146162270960977e-09,
+          "fraction_of_baseline": {
+            "surface_phonon": 4.8404413675297765e-05,
+            "oxide_tls_max": 0.00013887477298804118,
+            "surface_spins_1mT": 1.205774992485671e-08,
+            "surface_spins_interaction_bound": 6.665482094784757e-05,
+            "total": 0.0002539460653611114
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.9716727113113742,
+          "baseline_J_per_K": 1.658464908384391e-08,
+          "fraction_of_baseline": {
+            "surface_phonon": 3.049286984866345e-05,
+            "oxide_tls_max": 5.511249018326537e-05,
+            "surface_spins_1mT": 1.1962811780897228e-09,
+            "surface_spins_interaction_bound": 6.6129958057103235e-06,
+            "total": 9.221955211881724e-05
+          }
+        }
+      }
+    },
+    {
+      "material": "TeO2",
+      "cube_edge_m": 0.01,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.1789836437420205,
+          "baseline_J_per_K": 1.0365405677402449e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.6554076619549543e-05,
+            "oxide_tls_max": 0.00016242891984292692,
+            "surface_spins_1mT": 5.641059118652555e-07,
+            "surface_spins_interaction_bound": 0.0031183980606225383,
+            "total": 0.00329794516299688
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.2841188243611848,
+          "baseline_J_per_K": 4.1461622709609797e-07,
+          "fraction_of_baseline": {
+            "surface_phonon": 1.0428414797271515e-05,
+            "oxide_tls_max": 6.445995955718013e-05,
+            "surface_spins_1mT": 5.5966871412062023e-08,
+            "surface_spins_interaction_bound": 0.00030938427261798814,
+            "total": 0.0003843286138438518
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.4510105206749128,
+          "baseline_J_per_K": 1.6584649083843919e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 6.5694896600587796e-06,
+            "oxide_tls_max": 2.5580951902723833e-05,
+            "surface_spins_1mT": 5.552635672505402e-09,
+            "surface_spins_interaction_bound": 3.069480748851317e-05,
+            "total": 6.285080168696828e-05
+          }
+        }
+      }
+    },
+    {
+      "material": "TeO2",
+      "cube_edge_m": 0.05,
+      "at_predicted_T": {
+        "prefactor_0.25": {
+          "T_K": 0.10467026983032804,
+          "baseline_J_per_K": 2.5913514193506114e-06,
+          "fraction_of_baseline": {
+            "surface_phonon": 5.661414567774563e-06,
+            "oxide_tls_max": 9.498900856389485e-05,
+            "surface_spins_1mT": 1.649410891456785e-06,
+            "surface_spins_interaction_bound": 0.009118251244068907,
+            "total": 0.009220551078092033
+          }
+        },
+        "prefactor_1": {
+          "T_K": 0.166153696438458,
+          "baseline_J_per_K": 1.0365405677402446e-05,
+          "fraction_of_baseline": {
+            "surface_phonon": 3.566467693060327e-06,
+            "oxide_tls_max": 3.7696413029935746e-05,
+            "surface_spins_1mT": 1.636463607903384e-07,
+            "surface_spins_interaction_bound": 0.0009046451010590831,
+            "total": 0.0009460716281428696
+          }
+        },
+        "prefactor_4": {
+          "T_K": 0.2637525525148131,
+          "baseline_J_per_K": 4.146162270960978e-05,
+          "fraction_of_baseline": {
+            "surface_phonon": 2.2467338601283573e-06,
+            "oxide_tls_max": 1.4959831424786933e-05,
+            "surface_spins_1mT": 1.6235935747626818e-08,
+            "surface_spins_interaction_bound": 8.975216156744167e-05,
+            "total": 0.00010697496278810458
+          }
+        }
+      }
+    }
+  ]
+}
