@@ -1,0 +1,294 @@
+{
+  "P1": [
+    {
+      "T_star_1_K": 0.26297463022215095,
+      "coherence_length_over_Lmin": 0.0005999591972392469,
+      "gapped_correction_exp_minus_L_over_xi0": 0.0,
+      "lowest_mode_T_K": 2.198176737241943e-05,
+      "phonon_wavelength_over_Lmin": 5.925268400334063e-05,
+      "sample": "S1_block",
+      "scaling_exponent": -0.1367394460809468,
+      "smallest_dimension_m": 0.004
+    },
+    {
+      "T_star_1_K": 0.3426091384681875,
+      "coherence_length_over_Lmin": 0.00959934715582795,
+      "gapped_correction_exp_minus_L_over_xi0": 5.726836686914907e-46,
+      "lowest_mode_T_K": 0.0003517082779587109,
+      "phonon_wavelength_over_Lmin": 0.0007276841585774712,
+      "sample": "S2_plate",
+      "scaling_exponent": -0.1737113175787064,
+      "smallest_dimension_m": 0.00025
+    },
+    {
+      "T_star_1_K": 0.5547216748050328,
+      "coherence_length_over_Lmin": 0.09599347155827952,
+      "gapped_correction_exp_minus_L_over_xi0": 2.9908282892747716e-05,
+      "lowest_mode_T_K": 0.003517082779587109,
+      "phonon_wavelength_over_Lmin": 0.004494348318637457,
+      "sample": "S3_foil",
+      "scaling_exponent": -0.2624850097802667,
+      "smallest_dimension_m": 2.5e-05
+    }
+  ],
+  "P2": [
+    {
+      "T_star_1_K": 1.7768267785954603,
+      "cube_edge_m": 0.001,
+      "lowest_mode_T_K": 0.00014115197031765457,
+      "material": "Si",
+      "phonon_wavelength_over_L": 5.6312022681249984e-05,
+      "scaling_exponent": -0.3333333333332411
+    },
+    {
+      "T_star_1_K": 0.8247299334792855,
+      "cube_edge_m": 0.01,
+      "lowest_mode_T_K": 1.4115197031765458e-05,
+      "material": "Si",
+      "phonon_wavelength_over_L": 1.213205751303472e-05,
+      "scaling_exponent": -0.3333333333333244
+    },
+    {
+      "T_star_1_K": 0.4823049909457096,
+      "cube_edge_m": 0.05,
+      "lowest_mode_T_K": 2.8230394063530915e-06,
+      "material": "Si",
+      "phonon_wavelength_over_L": 4.149105306197536e-06,
+      "scaling_exponent": -0.33333333333335213
+    },
+    {
+      "T_star_1_K": 1.0445701267764766,
+      "cube_edge_m": 0.001,
+      "lowest_mode_T_K": 8.529836398246798e-05,
+      "material": "Ge",
+      "phonon_wavelength_over_L": 5.788451159258211e-05,
+      "scaling_exponent": -0.3333333333333313
+    },
+    {
+      "T_star_1_K": 0.4848465036371179,
+      "cube_edge_m": 0.01,
+      "lowest_mode_T_K": 8.5298363982468e-06,
+      "material": "Ge",
+      "phonon_wavelength_over_L": 1.247083997906116e-05,
+      "scaling_exponent": -0.33333333333335213
+    },
+    {
+      "T_star_1_K": 0.28353995538908433,
+      "cube_edge_m": 0.05,
+      "lowest_mode_T_K": 1.7059672796493599e-06,
+      "material": "Ge",
+      "phonon_wavelength_over_L": 4.264967279809742e-06,
+      "scaling_exponent": -0.3333333333332966
+    },
+    {
+      "T_star_1_K": 5.34021956283869,
+      "cube_edge_m": 0.001,
+      "lowest_mode_T_K": 0.0003205816911314585,
+      "material": "diamond",
+      "phonon_wavelength_over_L": 4.255385166446215e-05,
+      "scaling_exponent": -0.3333333333332966
+    },
+    {
+      "T_star_1_K": 2.478710349191258,
+      "cube_edge_m": 0.01,
+      "lowest_mode_T_K": 3.2058169113145854e-05,
+      "material": "diamond",
+      "phonon_wavelength_over_L": 9.167949422038824e-06,
+      "scaling_exponent": -0.3333333333332966
+    },
+    {
+      "T_star_1_K": 1.449558605785409,
+      "cube_edge_m": 0.05,
+      "lowest_mode_T_K": 6.411633822629171e-06,
+      "material": "diamond",
+      "phonon_wavelength_over_L": 3.1353945984069834e-06,
+      "scaling_exponent": -0.33333333333335213
+    },
+    {
+      "T_star_1_K": 0.6121154512948123,
+      "cube_edge_m": 0.001,
+      "lowest_mode_T_K": 4.5385325690181415e-05,
+      "material": "TeO2",
+      "phonon_wavelength_over_L": 5.255830940725958e-05,
+      "scaling_exponent": -0.3333333333332966
+    },
+    {
+      "T_star_1_K": 0.2841188243611848,
+      "cube_edge_m": 0.01,
+      "lowest_mode_T_K": 4.538532569018142e-06,
+      "material": "TeO2",
+      "phonon_wavelength_over_L": 1.132334450364291e-05,
+      "scaling_exponent": -0.3333333333332966
+    },
+    {
+      "T_star_1_K": 0.166153696438458,
+      "cube_edge_m": 0.05,
+      "lowest_mode_T_K": 9.077065138036284e-07,
+      "material": "TeO2",
+      "phonon_wavelength_over_L": 3.872529347432632e-06,
+      "scaling_exponent": -0.3333333333332966
+    }
+  ],
+  "P3": [
+    {
+      "T_star_1_K": 41.42554144066968,
+      "d32_m": 1e-08,
+      "electron_orbit_T_K": 190.85900809644687,
+      "electron_thermal_length_over_d": 4.6072785402165035,
+      "kubo_spacing_K": 0.8852349565469999,
+      "lowest_mode_T_K": 6.298967742359958,
+      "metal": "Cu",
+      "phonon_wavelength_over_d": 0.10778553061395581,
+      "scaling_exponent": -0.35768451121964695
+    },
+    {
+      "T_star_1_K": 32.47893525608213,
+      "d32_m": 2e-08,
+      "electron_orbit_T_K": 95.42950404822344,
+      "electron_thermal_length_over_d": 2.9381968126665403,
+      "kubo_spacing_K": 0.11065436956837499,
+      "lowest_mode_T_K": 3.149483871179979,
+      "metal": "Cu",
+      "phonon_wavelength_over_d": 0.06873799787381961,
+      "scaling_exponent": -0.34704216245518005
+    },
+    {
+      "T_star_1_K": 23.618935863538805,
+      "d32_m": 5e-08,
+      "electron_orbit_T_K": 38.17180161928938,
+      "electron_thermal_length_over_d": 1.6161524735843935,
+      "kubo_spacing_K": 0.0070818796523760014,
+      "lowest_mode_T_K": 1.2597935484719915,
+      "metal": "Cu",
+      "phonon_wavelength_over_d": 0.03780927295751588,
+      "scaling_exponent": -0.35052072159191816
+    },
+    {
+      "T_star_1_K": 28.464124524527506,
+      "d32_m": 1e-08,
+      "electron_orbit_T_K": 168.97708360131287,
+      "electron_thermal_length_over_d": 5.936493267365575,
+      "kubo_spacing_K": 1.3808540286091746,
+      "lowest_mode_T_K": 4.669862975045266,
+      "metal": "Ag",
+      "phonon_wavelength_over_d": 0.11629621491942684,
+      "scaling_exponent": -0.3597254318339349
+    },
+    {
+      "T_star_1_K": 22.320505349142856,
+      "d32_m": 2e-08,
+      "electron_orbit_T_K": 84.48854180065644,
+      "electron_thermal_length_over_d": 3.7852432316861013,
+      "kubo_spacing_K": 0.17260675357614683,
+      "lowest_mode_T_K": 2.334931487522633,
+      "metal": "Ag",
+      "phonon_wavelength_over_d": 0.07415311372699047,
+      "scaling_exponent": -0.3447060521373224
+    },
+    {
+      "T_star_1_K": 16.303326678284208,
+      "d32_m": 5e-08,
+      "electron_orbit_T_K": 33.79541672026257,
+      "electron_thermal_length_over_d": 2.0729153863596177,
+      "kubo_spacing_K": 0.011046832228873399,
+      "lowest_mode_T_K": 0.9339725950090534,
+      "metal": "Ag",
+      "phonon_wavelength_over_d": 0.04060852129776692,
+      "scaling_exponent": -0.3432132375287278
+    },
+    {
+      "T_star_1_K": 20.873340244069883,
+      "d32_m": 1e-08,
+      "electron_orbit_T_K": 170.19274607326474,
+      "electron_thermal_length_over_d": 8.153594205968856,
+      "kubo_spacing_K": 1.2144280339133404,
+      "lowest_mode_T_K": 3.4159531414532602,
+      "metal": "Au",
+      "phonon_wavelength_over_d": 0.11600567233065032,
+      "scaling_exponent": -0.3591547340648926
+    },
+    {
+      "T_star_1_K": 16.37602916337675,
+      "d32_m": 2e-08,
+      "electron_orbit_T_K": 85.09637303663237,
+      "electron_thermal_length_over_d": 5.196398479000109,
+      "kubo_spacing_K": 0.15180350423916755,
+      "lowest_mode_T_K": 1.7079765707266301,
+      "metal": "Au",
+      "phonon_wavelength_over_d": 0.07393202114634143,
+      "scaling_exponent": -0.3438453324975388
+    },
+    {
+      "T_star_1_K": 11.974476130855203,
+      "d32_m": 5e-08,
+      "electron_orbit_T_K": 34.03854921465295,
+      "electron_thermal_length_over_d": 2.842591929925369,
+      "kubo_spacing_K": 0.009715424271306724,
+      "lowest_mode_T_K": 0.683190628290652,
+      "metal": "Au",
+      "phonon_wavelength_over_d": 0.04044311988831551,
+      "scaling_exponent": -0.3415999413993731
+    },
+    {
+      "T_star_1_K": 31.091769946512173,
+      "d32_m": 1e-08,
+      "kubo_spacing_K": 0.08153255182082801,
+      "lowest_mode_T_K": 5.410109622535287,
+      "metal": "Pd",
+      "phonon_wavelength_over_d": 0.1233445294955132,
+      "scaling_exponent": -0.4113117625843543
+    },
+    {
+      "T_star_1_K": 23.199592600485364,
+      "d32_m": 2e-08,
+      "kubo_spacing_K": 0.010191568977603501,
+      "lowest_mode_T_K": 2.7050548112676434,
+      "metal": "Pd",
+      "phonon_wavelength_over_d": 0.08265230776412533,
+      "scaling_exponent": -0.4399358642939166
+    },
+    {
+      "T_star_1_K": 14.895806798969968,
+      "d32_m": 5e-08,
+      "kubo_spacing_K": 0.0006522604145666242,
+      "lowest_mode_T_K": 1.0820219245070575,
+      "metal": "Pd",
+      "phonon_wavelength_over_d": 0.05149099725837567,
+      "scaling_exponent": -0.5400246859577074
+    },
+    {
+      "T_star_1_K": 28.328108068979905,
+      "d32_m": 1e-08,
+      "kubo_spacing_K": 0.11602420293798955,
+      "lowest_mode_T_K": 4.781438785780241,
+      "metal": "Pt",
+      "phonon_wavelength_over_d": 0.11964658374339496,
+      "scaling_exponent": -0.3895166310952103
+    },
+    {
+      "T_star_1_K": 21.585122770567548,
+      "d32_m": 2e-08,
+      "kubo_spacing_K": 0.014503025367248694,
+      "lowest_mode_T_K": 2.3907193928901207,
+      "metal": "Pt",
+      "phonon_wavelength_over_d": 0.0785115143979797,
+      "scaling_exponent": -0.3996710911182699
+    },
+    {
+      "T_star_1_K": 14.640267224408015,
+      "d32_m": 5e-08,
+      "kubo_spacing_K": 0.0009281936235039164,
+      "lowest_mode_T_K": 0.9562877571560484,
+      "metal": "Pt",
+      "phonon_wavelength_over_d": 0.04630190559249436,
+      "scaling_exponent": -0.45615105199359185
+    }
+  ],
+  "generated_by": "scripts/locality_table.py",
+  "inputs": "planning values as in surface_baseline_table.py and p3_prediction_table.py; free-electron v_F",
+  "known_exponents": {
+    "Kubo level spacing": -3.0,
+    "local surface mechanism (any)": 0.0,
+    "lowest sound mode, shell effects": -1.0
+  }
+}
